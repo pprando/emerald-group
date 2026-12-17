@@ -1,7 +1,18 @@
-﻿<template>
+<script setup lang="ts">
+const { prefersReducedMotion } = useMotionPreference()
+const { supported: webgl } = useWebGLSupport()
+</script>
+
+<template>
   <main aria-label="Emerald Group">
-    <h1 class="sr-only">
-      Emerald Group
-    </h1>
+    <HeroSection
+      :reduced-motion="prefersReducedMotion"
+      :webgl="webgl"
+    />
+    <GroupSection />
+    <CompaniesSection />
+    <CapabilitiesSection />
+    <VisionSection />
+    <ContactSection />
   </main>
 </template>
