@@ -8,7 +8,7 @@ function onAnchorClick() {
 </script>
 
 <template>
-  <header class="fixed inset-x-0 top-0 z-50 border-b border-(--border-dark) bg-[rgba(5,9,6,0.75)] backdrop-blur-xl">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-(--border-dark) bg-(--header-bg) backdrop-blur-xl">
     <div class="mx-auto flex h-16 max-w-(--ui-container) items-center justify-between px-6 md:h-20">
       <a
         href="#inicio"
@@ -56,7 +56,7 @@ function onAnchorClick() {
     <div
       v-show="mobileOpen"
       id="menu-mobile"
-      class="border-t border-(--border-dark) bg-[rgba(5,9,6,0.95)] lg:hidden"
+      class="border-t border-(--border-dark) bg-(--header-bg-solid) lg:hidden"
     >
       <nav aria-label="Navegação móvel">
         <ul class="flex flex-col px-6 py-4">

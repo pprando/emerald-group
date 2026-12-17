@@ -1,10 +1,13 @@
 export default defineNuxtPlugin((nuxtApp) => {
   nuxtApp.vueApp.directive('reveal', {
-    getSSRProps: () => ({}),
+    getSSRProps: () => ({ class: ['reveal'] }),
     mounted(el: HTMLElement, binding: { value?: number }) {
-      el.classList.add('reveal')
       if (binding.value) {
         el.style.transitionDelay = `${binding.value}ms`
+      }
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        el.classList.add('reveal-visible')
+        return
       }
       const observer = new IntersectionObserver(
         (entries) => {
@@ -18,7 +21,6 @@ export default defineNuxtPlugin((nuxtApp) => {
         { threshold: 0.15 }
       )
       observer.observe(el)
-      el.dataset.revealObserver = 'active'
       ;(el as HTMLElement & { _revealObserver?: IntersectionObserver })._revealObserver = observer
     },
     unmounted(el: HTMLElement) {

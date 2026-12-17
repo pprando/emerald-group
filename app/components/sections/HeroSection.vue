@@ -39,7 +39,7 @@ const showScene = computed(() => props.webgl)
       <div class="max-w-2xl py-24 md:py-32">
         <p
           v-reveal
-          class="mb-6 inline-block rounded-full border border-[rgba(139,221,178,0.2)] bg-[rgba(15,35,24,0.5)] px-4 py-1.5 text-xs font-medium tracking-[0.3em] text-(--emerald-bright)"
+          class="mb-6 inline-block rounded-full border border-(--glass-border-strong)/60 bg-(--glass-bg) px-4 py-1.5 text-xs font-medium tracking-[0.3em] text-(--emerald-bright)"
         >
           {{ HERO.kicker }}
         </p>
