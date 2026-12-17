@@ -1,0 +1,55 @@
+﻿@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+
+  --emerald-black: #050906;
+  --deep-forest: #09140E;
+  --dark-emerald: #0D2418;
+  --emerald-primary: #00A86B;
+  --emerald-bright: #20D98B;
+  --emerald-soft: #8BDDB2;
+  --ice-white: #F1F5F2;
+  --muted-gray: #89968D;
+  --border-dark: #1B2A20;
+}
+
+:root {
+  color-scheme: dark;
+  --ui-container: 80rem;
+  --ui-bg: var(--emerald-black);
+  --ui-bg-muted: var(--deep-forest);
+  --ui-text-dimmed: var(--muted-gray);
+  --ui-text-muted: var(--muted-gray);
+  --ui-text-highlighted: var(--ice-white);
+  --ui-border-muted: var(--border-dark);
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--emerald-black);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--emerald-black);
+  color: var(--ice-white);
+  font-family: 'Inter', sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
