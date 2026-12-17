@@ -1,6 +1,6 @@
 export default defineNuxtPlugin((nuxtApp) => {
   nuxtApp.vueApp.directive('reveal', {
-    getSSRProps: () => ({ class: ['reveal'] }),
+    getSSRProps: () => ({ class: 'reveal' }),
     mounted(el: HTMLElement, binding: { value?: number }) {
       if (binding.value) {
         el.style.transitionDelay = `${binding.value}ms`
